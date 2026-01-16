@@ -327,7 +327,7 @@
 		
 		{#each filteredItems as item, index}
 			{@const typeConfig = getItemTypeConfig(item.type)}
-			<a href="{item.type === 'lost' ? '/search/' : '/temuan/'}{item.id}" class="item-card" style="border-left: 6px solid {typeConfig.borderColor}; background: linear-gradient(135deg, {typeConfig.bgColor}, rgba(255,255,255,0.9)); display: block; text-decoration: none; color: inherit; cursor: pointer;">
+			<div class="item-card" style="border-left: 6px solid {typeConfig.borderColor}; background: linear-gradient(135deg, {typeConfig.bgColor}, rgba(255,255,255,0.9)); position: relative; padding: 1.5rem; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); margin-bottom: 1rem;">
 				<div class="item-header">
 					<div class="item-title" style="display: flex; align-items: center; gap: 10px;">
 						<span style="background: {typeConfig.color}; color: white; padding: 4px 8px; border-radius: 20px; font-size: 12px; font-weight: 600; text-transform: uppercase;">
@@ -384,10 +384,15 @@
 					</div>
 				{/if}
 				
-				<div class="item-info" style="font-size: 14px; color: #888; margin-top: 10px;">
-					<strong>🕰️ Dilaporkan:</strong> {formatDateReported(item.dateReported)}
+				<div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px;">
+					<div class="item-info" style="font-size: 14px; color: #888; margin: 0;">
+						<strong>🕰️ Dilaporkan:</strong> {formatDateReported(item.dateReported)}
+					</div>
+					<a href="{item.type === 'lost' ? '/search/' : '/temuan/'}{item.id}" class="btn" style="padding: 6px 15px; font-size: 12px; border-radius: 20px; background: linear-gradient(45deg, #667eea, #764ba2);">
+						👁️ Detail Laporan
+					</a>
 				</div>
-			</a>
+			</div>
 		{/each}
 	{/if}
 </div>

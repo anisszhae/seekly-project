@@ -160,7 +160,7 @@
 		</div>
 		
 		{#each filteredReports as report}
-			<a href="/temuan/{report.id}" class="card item-card" style="border-left-color: #27ae60; display: block; text-decoration: none; color: inherit; cursor: pointer;">
+			<div class="card item-card" style="border-left-color: #27ae60; position: relative; display: block; border-left-width: 6px; margin-bottom: 1.5rem;">
 				<div class="item-header">
 					<div>
 						<div class="item-title" style="color: #27ae60;">{report.itemName}</div>
@@ -206,13 +206,19 @@
 						
 						<div class="item-info">
 							<strong>📞 Kontak:</strong> 
-							<a href="tel:{report.reporterPhone}" style="color: #27ae60; text-decoration: none;">{report.reporterPhone}</a>
+							<a href={"tel:" + report.reporterPhone} style="color: #27ae60; text-decoration: none;">{report.reporterPhone}</a>
 							| 
-							<a href="mailto:{report.reporterEmail}" style="color: #27ae60; text-decoration: none;">{report.reporterEmail}</a>
+							<a href={"mailto:" + report.reporterEmail} style="color: #27ae60; text-decoration: none;">{report.reporterEmail}</a>
+						</div>
+
+						<div style="margin-top: 1rem;">
+							<a href="/temuan/{report.id}" class="btn" style="background: linear-gradient(45deg, #27ae60, #2ecc71); padding: 8px 16px; font-size: 12px; border-radius: 20px;">
+								👁️ Lihat Detail
+							</a>
 						</div>
 					</div>
 				</div>
-			</a>
+			</div>
 		{/each}
 	{/if}
 </div>

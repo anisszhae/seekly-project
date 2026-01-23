@@ -9,19 +9,37 @@ export const nodes = [
 	() => import('./nodes/5'),
 	() => import('./nodes/6'),
 	() => import('./nodes/7'),
-	() => import('./nodes/8')
+	() => import('./nodes/8'),
+	() => import('./nodes/9'),
+	() => import('./nodes/10'),
+	() => import('./nodes/11'),
+	() => import('./nodes/12'),
+	() => import('./nodes/13'),
+	() => import('./nodes/14'),
+	() => import('./nodes/15'),
+	() => import('./nodes/16'),
+	() => import('./nodes/17')
 ];
 
 export const server_loads = [];
 
 export const dictionary = {
 		"/": [2],
-		"/demo": [3],
-		"/found": [4],
-		"/reports": [5],
-		"/search": [6],
-		"/status": [7],
-		"/temuan": [8]
+		"/chat": [3],
+		"/community": [4],
+		"/community/chat": [5],
+		"/community/[id]": [6],
+		"/component-test": [7],
+		"/demo": [8],
+		"/found": [9],
+		"/reports": [10],
+		"/reports/[id]": [11],
+		"/search": [12],
+		"/search/[id]": [13],
+		"/status": [14],
+		"/temuan": [15],
+		"/temuan/[id]": [16],
+		"/test": [17]
 	};
 
 export const hooks = {
@@ -32,6 +50,7 @@ export const hooks = {
 };
 
 export const decoders = Object.fromEntries(Object.entries(hooks.transport).map(([k, v]) => [k, v.decode]));
+export const encoders = Object.fromEntries(Object.entries(hooks.transport).map(([k, v]) => [k, v.encode]));
 
 export const hash = false;
 

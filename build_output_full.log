@@ -1,0 +1,1087 @@
+﻿
+> lost-items-app@0.0.1 build
+> vite build
+
+[36mvite v6.4.1 [32mbuilding SSR bundle for production...[36m[39m
+transforming...
+node.exe : 4:42:13 PM 
+[vite-plugin-svelte] src/rou
+tes/chat/+page.svelte:122:2 
+Buttons and links should 
+either contain text or have 
+an `aria-label` or 
+`aria-labelledby` attribute
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (4:42:  
+  13 PM [vit...edby` attr   
+ ibute:String) [], Remot    
+eException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+https://svelte.dev/e/a11y_co
+nsider_explicit_label
+120:       
+on:keydown={handleKeydown}
+121:     />
+122:     <button 
+class="send-btn" 
+on:click={sendMessage} disab
+led={!newMessage.trim()}>
+                  ^
+123:       <svg viewBox="0 
+0 24 24" width="24" 
+height="24">
+124:         <path 
+fill="currentColor" 
+d="M2.01 21L23 12 2.01 3 2 
+10l15 2-15 2z"></path>
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/community/chat/+page.sve
+lte:234:2 Buttons and links 
+should either contain text 
+or have an `aria-label` or 
+`aria-labelledby` attribute
+https://svelte.dev/e/a11y_co
+nsider_explicit_label
+232:       rows="1"
+233:     ></textarea>
+234:     <button
+                 ^
+235:       
+on:click={sendMessage}
+236:       disabled={!newMes
+sage.trim()}
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:204:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+202:           
+203:           <div 
+class="info-item">
+204:             
+<label>≡ƒÅ╖∩╕Å Nama 
+Barang:</label>
+                            
+                    ^
+205:             
+<p>{report.nama_barang || 
+'-'}</p>
+206:           </div>
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:209:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+207:           
+208:           <div 
+class="info-item">
+209:             
+<label>≡ƒôï Jenis 
+Laporan:</label>
+                            
+                     ^
+210:             <p>
+211:               {#if 
+report.jenis_laporan === 
+'Barang Hilang'}
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:220:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+218:           
+219:           <div 
+class="info-item">
+220:             
+<label>≡ƒôì Lokasi 
+Terakhir:</label>
+                            
+                       ^
+221:             
+<p>{report.lokasi_terakhir 
+|| '-'}</p>
+222:           </div>
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:225:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+223:           
+224:           <div 
+class="info-item">
+225:             
+<label>≡ƒô¥ 
+Deskripsi:</label>
+                            
+                 ^
+226:             <p 
+style="white-space: pre-wrap
+;">{report.deskripsi || 
+'-'}</p>
+227:           </div>
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:235:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+233:           
+234:           <div 
+class="info-item">
+235:             
+<label>≡ƒôà Tanggal 
+Laporan:</label>
+                            
+                       ^
+236:             <p>{formatD
+ate(report.tanggal_laporan)}
+</p>
+237:           </div>
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:240:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+238:           
+239:           <div 
+class="info-item">
+240:             
+<label>≡ƒò░∩╕Å Waktu 
+Dilaporkan:</label>
+                            
+                         ^
+241:             <p>{formatD
+ateReported(report.dateRepor
+ted)}</p>
+242:           </div>
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:245:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+243:           
+244:           <div 
+class="info-item">
+245:             
+<label>≡ƒæñ Pelapor:</label>
+                            
+               ^
+246:             
+<p>{report.reporterName || 
+'-'}</p>
+247:           </div>
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:251:7 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+249:           {#if 
+report.jenis_laporan === 
+'Barang Hilang' && 
+report.contact}
+250:             <div 
+class="info-item">
+251:               
+<label>≡ƒô₧ Kontak 
+Pelapor:</label>
+                            
+                        ^
+252:               
+<p>{report.contact}</p>
+253:             </div>
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:256:7 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+254:           {:else if 
+report.jenis_laporan === 
+'Barang Ditemukan'}
+255:             <div 
+class="info-item">
+256:               
+<label>≡ƒô₧ Telepon 
+Pelapor:</label>
+                            
+                         ^
+257:               
+<p>{report.reporterPhone || 
+'-'}</p>
+258:             </div>
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:260:7 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+258:             </div>
+259:             <div 
+class="info-item">
+260:               
+<label>Γ£ë∩╕Å Email 
+Pelapor:</label>
+                            
+                       ^
+261:               
+<p>{report.reporterEmail || 
+'-'}</p>
+262:             </div>
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:265:8 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+263:             {#if 
+report.timeFound}
+264:               <div 
+class="info-item">
+265:                 
+<label>≡ƒò░∩╕Å Waktu 
+Ditemukan:</label>
+                            
+                            
+^
+266:                 
+<p>{report.timeFound}</p>
+267:               </div>
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:274:7 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+272:           {#if 
+report.foto_barang}
+273:             <div 
+class="info-item">
+274:               
+<label>≡ƒô╕ Foto 
+Barang:</label>
+                            
+                     ^
+275:               <div 
+style="margin-top: 0.5rem;">
+276:                 <img 
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:326:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+324:           
+325:           <div 
+style="margin-bottom: 
+1rem;">
+326:             <label 
+style="display: block; 
+margin-bottom: 0.5rem; 
+font-weight: 600;">Status 
+Baru:</label>
+                            
+                            
+                            
+                         ^
+327:             <select 
+bind:value={newStatus} 
+style="width: 100%; 
+padding: 10px; 
+border-radius: 8px; border: 
+2px solid #e2e8f0;">
+328:               <option 
+value="">-- Pilih Status 
+--</option>
+4:42:14 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:336:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+334:           
+335:           <div 
+style="margin-bottom: 
+1rem;">
+336:             <label 
+style="display: block; 
+margin-bottom: 0.5rem; 
+font-weight: 600;">Catatan 
+(Opsional):</label>
+                            
+                            
+                            
+                            
+    ^
+337:             <textarea 
+338:               
+bind:value={statusNotes} 
+4:42:15 PM 
+[vite-plugin-svelte] src/lib
+/components/ChatSystem.svelt
+e:4:12 Component has unused 
+export property 'reportId'. 
+If it is for external 
+reference only, please 
+consider using `export 
+const reportId`
+https://svelte.dev/e/export_
+let_unused
+2:   import { 
+createEventDispatcher } 
+from 'svelte';
+3:   
+4:   export let reportId;
+                        ^
+5:   export let comments = 
+[];
+6:   
+4:42:15 PM 
+[vite-plugin-svelte] src/lib
+/components/ChatSystem.svelt
+e:210:1 Unused CSS selector 
+".overflow-y-auto::-webkit-s
+crollbar"
+https://svelte.dev/e/css_unu
+sed_selector
+208: <style>
+209:   /* Custom scrollbar 
+*/
+210:   .overflow-y-auto::-we
+bkit-scrollbar {
+                            
+              ^
+211:     width: 6px;
+212:   }
+4:42:15 PM 
+[vite-plugin-svelte] src/lib
+/components/ChatSystem.svelt
+e:214:1 Unused CSS selector 
+".overflow-y-auto::-webkit-s
+crollbar-track"
+https://svelte.dev/e/css_unu
+sed_selector
+212:   }
+213:   
+214:   .overflow-y-auto::-we
+bkit-scrollbar-track {
+                            
+                    ^
+215:     background: 
+#f1f5f9;
+216:     border-radius: 3px;
+4:42:15 PM 
+[vite-plugin-svelte] src/lib
+/components/ChatSystem.svelt
+e:219:1 Unused CSS selector 
+".overflow-y-auto::-webkit-s
+crollbar-thumb"
+https://svelte.dev/e/css_unu
+sed_selector
+217:   }
+218:   
+219:   .overflow-y-auto::-we
+bkit-scrollbar-thumb {
+                            
+                    ^
+220:     background: 
+#cbd5e1;
+221:     border-radius: 3px;
+4:42:15 PM 
+[vite-plugin-svelte] src/lib
+/components/ChatSystem.svelt
+e:224:1 Unused CSS selector 
+".overflow-y-auto::-webkit-s
+crollbar-thumb:hover"
+https://svelte.dev/e/css_unu
+sed_selector
+222:   }
+223:   
+224:   .overflow-y-auto::-we
+bkit-scrollbar-thumb:hover {
+                            
+                          ^
+225:     background: 
+#94a3b8;
+226:   }
+4:42:15 PM 
+[vite-plugin-svelte] src/lib
+/components/ChatSystem.svelt
+e:447:1 Unused CSS selector 
+".animate-bounce"
+https://svelte.dev/e/css_unu
+sed_selector
+445:   }
+446: 
+447:   .animate-bounce {
+                      ^
+448:     animation: bounce 
+1.4s infinite;
+449:   }
+[33mnode_modules/@sveltejs/
+kit/src/runtime/client/clien
+t.js (333:26): "fork" is 
+not exported by "node_module
+s/svelte/src/index-server.js
+", imported by "node_modules
+/@sveltejs/kit/src/runtime/c
+lient/client.js".[39m
+[32mΓ£ô[39m 214 modules transformed.
+rendering chunks...
+[36mvite v6.4.1 [32mbuilding for production...[36m[39m
+transforming...
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/chat/+page.svelte:122:2 
+Buttons and links should 
+either contain text or have 
+an `aria-label` or 
+`aria-labelledby` attribute
+https://svelte.dev/e/a11y_co
+nsider_explicit_label
+120:       
+on:keydown={handleKeydown}
+121:     />
+122:     <button 
+class="send-btn" 
+on:click={sendMessage} disab
+led={!newMessage.trim()}>
+                  ^
+123:       <svg viewBox="0 
+0 24 24" width="24" 
+height="24">
+124:         <path 
+fill="currentColor" 
+d="M2.01 21L23 12 2.01 3 2 
+10l15 2-15 2z"></path>
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/community/chat/+page.sve
+lte:234:2 Buttons and links 
+should either contain text 
+or have an `aria-label` or 
+`aria-labelledby` attribute
+https://svelte.dev/e/a11y_co
+nsider_explicit_label
+232:       rows="1"
+233:     ></textarea>
+234:     <button
+                 ^
+235:       
+on:click={sendMessage}
+236:       disabled={!newMes
+sage.trim()}
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:204:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+202:           
+203:           <div 
+class="info-item">
+204:             
+<label>≡ƒÅ╖∩╕Å Nama 
+Barang:</label>
+                            
+                    ^
+205:             
+<p>{report.nama_barang || 
+'-'}</p>
+206:           </div>
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:209:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+207:           
+208:           <div 
+class="info-item">
+209:             
+<label>≡ƒôï Jenis 
+Laporan:</label>
+                            
+                     ^
+210:             <p>
+211:               {#if 
+report.jenis_laporan === 
+'Barang Hilang'}
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:220:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+218:           
+219:           <div 
+class="info-item">
+220:             
+<label>≡ƒôì Lokasi 
+Terakhir:</label>
+                            
+                       ^
+221:             
+<p>{report.lokasi_terakhir 
+|| '-'}</p>
+222:           </div>
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:225:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+223:           
+224:           <div 
+class="info-item">
+225:             
+<label>≡ƒô¥ 
+Deskripsi:</label>
+                            
+                 ^
+226:             <p 
+style="white-space: pre-wrap
+;">{report.deskripsi || 
+'-'}</p>
+227:           </div>
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:235:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+233:           
+234:           <div 
+class="info-item">
+235:             
+<label>≡ƒôà Tanggal 
+Laporan:</label>
+                            
+                       ^
+236:             <p>{formatD
+ate(report.tanggal_laporan)}
+</p>
+237:           </div>
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:240:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+238:           
+239:           <div 
+class="info-item">
+240:             
+<label>≡ƒò░∩╕Å Waktu 
+Dilaporkan:</label>
+                            
+                         ^
+241:             <p>{formatD
+ateReported(report.dateRepor
+ted)}</p>
+242:           </div>
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:245:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+243:           
+244:           <div 
+class="info-item">
+245:             
+<label>≡ƒæñ Pelapor:</label>
+                            
+               ^
+246:             
+<p>{report.reporterName || 
+'-'}</p>
+247:           </div>
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:251:7 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+249:           {#if 
+report.jenis_laporan === 
+'Barang Hilang' && 
+report.contact}
+250:             <div 
+class="info-item">
+251:               
+<label>≡ƒô₧ Kontak 
+Pelapor:</label>
+                            
+                        ^
+252:               
+<p>{report.contact}</p>
+253:             </div>
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:256:7 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+254:           {:else if 
+report.jenis_laporan === 
+'Barang Ditemukan'}
+255:             <div 
+class="info-item">
+256:               
+<label>≡ƒô₧ Telepon 
+Pelapor:</label>
+                            
+                         ^
+257:               
+<p>{report.reporterPhone || 
+'-'}</p>
+258:             </div>
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:260:7 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+258:             </div>
+259:             <div 
+class="info-item">
+260:               
+<label>Γ£ë∩╕Å Email 
+Pelapor:</label>
+                            
+                       ^
+261:               
+<p>{report.reporterEmail || 
+'-'}</p>
+262:             </div>
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:265:8 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+263:             {#if 
+report.timeFound}
+264:               <div 
+class="info-item">
+265:                 
+<label>≡ƒò░∩╕Å Waktu 
+Ditemukan:</label>
+                            
+                            
+^
+266:                 
+<p>{report.timeFound}</p>
+267:               </div>
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:274:7 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+272:           {#if 
+report.foto_barang}
+273:             <div 
+class="info-item">
+274:               
+<label>≡ƒô╕ Foto 
+Barang:</label>
+                            
+                     ^
+275:               <div 
+style="margin-top: 0.5rem;">
+276:                 <img 
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:326:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+324:           
+325:           <div 
+style="margin-bottom: 
+1rem;">
+326:             <label 
+style="display: block; 
+margin-bottom: 0.5rem; 
+font-weight: 600;">Status 
+Baru:</label>
+                            
+                            
+                            
+                         ^
+327:             <select 
+bind:value={newStatus} 
+style="width: 100%; 
+padding: 10px; 
+border-radius: 8px; border: 
+2px solid #e2e8f0;">
+328:               <option 
+value="">-- Pilih Status 
+--</option>
+4:42:18 PM 
+[vite-plugin-svelte] src/rou
+tes/reports/[id]/+page.svelt
+e:336:6 A form label must 
+be associated with a control
+https://svelte.dev/e/a11y_la
+bel_has_associated_control
+334:           
+335:           <div 
+style="margin-bottom: 
+1rem;">
+336:             <label 
+style="display: block; 
+margin-bottom: 0.5rem; 
+font-weight: 600;">Catatan 
+(Opsional):</label>
+                            
+                            
+                            
+                            
+    ^
+337:             <textarea 
+338:               
+bind:value={statusNotes} 
+4:42:19 PM 
+[vite-plugin-svelte] src/lib
+/components/ChatSystem.svelt
+e:4:12 Component has unused 
+export property 'reportId'. 
+If it is for external 
+reference only, please 
+consider using `export 
+const reportId`
+https://svelte.dev/e/export_
+let_unused
+2:   import { 
+createEventDispatcher } 
+from 'svelte';
+3:   
+4:   export let reportId;
+                        ^
+5:   export let comments = 
+[];
+6:   
+4:42:19 PM 
+[vite-plugin-svelte] src/lib
+/components/ChatSystem.svelt
+e:210:1 Unused CSS selector 
+".overflow-y-auto::-webkit-s
+crollbar"
+https://svelte.dev/e/css_unu
+sed_selector
+208: <style>
+209:   /* Custom scrollbar 
+*/
+210:   .overflow-y-auto::-we
+bkit-scrollbar {
+                            
+              ^
+211:     width: 6px;
+212:   }
+4:42:19 PM 
+[vite-plugin-svelte] src/lib
+/components/ChatSystem.svelt
+e:214:1 Unused CSS selector 
+".overflow-y-auto::-webkit-s
+crollbar-track"
+https://svelte.dev/e/css_unu
+sed_selector
+212:   }
+213:   
+214:   .overflow-y-auto::-we
+bkit-scrollbar-track {
+                            
+                    ^
+215:     background: 
+#f1f5f9;
+216:     border-radius: 3px;
+4:42:19 PM 
+[vite-plugin-svelte] src/lib
+/components/ChatSystem.svelt
+e:219:1 Unused CSS selector 
+".overflow-y-auto::-webkit-s
+crollbar-thumb"
+https://svelte.dev/e/css_unu
+sed_selector
+217:   }
+218:   
+219:   .overflow-y-auto::-we
+bkit-scrollbar-thumb {
+                            
+                    ^
+220:     background: 
+#cbd5e1;
+221:     border-radius: 3px;
+4:42:19 PM 
+[vite-plugin-svelte] src/lib
+/components/ChatSystem.svelt
+e:224:1 Unused CSS selector 
+".overflow-y-auto::-webkit-s
+crollbar-thumb:hover"
+https://svelte.dev/e/css_unu
+sed_selector
+222:   }
+223:   
+224:   .overflow-y-auto::-we
+bkit-scrollbar-thumb:hover {
+                            
+                          ^
+225:     background: 
+#94a3b8;
+226:   }
+4:42:19 PM 
+[vite-plugin-svelte] src/lib
+/components/ChatSystem.svelt
+e:447:1 Unused CSS selector 
+".animate-bounce"
+https://svelte.dev/e/css_unu
+sed_selector
+445:   }
+446: 
+447:   .animate-bounce {
+                      ^
+448:     animation: bounce 
+1.4s infinite;
+449:   }
+[33mnode_modules/@sveltejs/
+kit/src/runtime/client/clien
+t.js (332:26): "fork" is 
+not exported by "node_module
+s/svelte/src/index-client.js
+", imported by "node_modules
+/@sveltejs/kit/src/runtime/c
+lient/client.js".[39m
+[32mΓ£ô[39m 194 modules transformed.
+rendering chunks...
+computing gzip size...
+[2m.svelte-kit/output/client/[22m[32m_app/version.json                              [39m[1m[2m 0.03 kB[22m[1m[22m[2m Γöé gzip: 0.05 kB[22m
+[2m.svelte-kit/output/client/[22m[32m.vite/manifest.json                            [39m[1m[2m15.05 kB[22m[1m[22m[2m Γöé gzip: 1.65 kB[22m
+[2m.svelte-kit/output/client/[22m[35m_app/immutable/assets/11.Bfia4Xfj.css          [39m[1m[2m 0.88 kB[22m[1m[22m[2m Γöé gzip: 0.39 kB[22m
+[2m.svelte-kit/output/client/[22m[35m_app/immutable/assets/9.C62OQuHh.css           [39m[1m[2m 1.14 kB[22m[1m[22m[2m Γöé gzip: 0.50 kB[22m
+[2m.svelte-kit/output/client/[22m[35m_app/immutable/assets/10.CWfLod3A.css          [39m[1m[2m 2.35 kB[22m[1m[22m[2m Γöé gzip: 0.85 kB[22m
+[2m.svelte-kit/output/client/[22m[35m_app/immutable/assets/13.DbpW7Gaz.css          [39m[1m[2m 2.68 kB[22m[1m[22m[2m Γöé gzip: 0.90 kB[22m
+[2m.svelte-kit/output/client/[22m[35m_app/immutable/assets/3.DZsiTMjA.css           [39m[1m[2m 2.73 kB[22m[1m[22m[2m Γöé gzip: 0.81 kB[22m
+[2m.svelte-kit/output/client/[22m[35m_app/immutable/assets/16.CeHfVagU.css          [39m[1m[2m 2.74 kB[22m[1m[22m[2m Γöé gzip: 0.91 kB[22m
+[2m.svelte-kit/output/client/[22m[35m_app/immutable/assets/12.BfZm7Upi.css          [39m[1m[2m 3.06 kB[22m[1m[22m[2m Γöé gzip: 0.99 kB[22m
+[2m.svelte-kit/output/client/[22m[35m_app/immutable/assets/14.BQWWskDY.css          [39m[1m[2m 3.66 kB[22m[1m[22m[2m Γöé gzip: 1.16 kB[22m
+[2m.svelte-kit/output/client/[22m[35m_app/immutable/assets/5.CuzmEWJK.css           [39m[1m[2m 4.03 kB[22m[1m[22m[2m Γöé gzip: 1.24 kB[22m
+[2m.svelte-kit/output/client/[22m[35m_app/immutable/assets/4.8sLAMXa8.css           [39m[1m[2m 5.05 kB[22m[1m[22m[2m Γöé gzip: 1.34 kB[22m
+[2m.svelte-kit/output/client/[22m[35m_app/immutable/assets/6.BP0KhqkF.css           [39m[1m[2m 5.57 kB[22m[1m[22m[2m Γöé gzip: 1.54 kB[22m
+[2m.svelte-kit/output/client/[22m[35m_app/immutable/assets/ChatSystem.BwMiLJJX.css  [39m[1m[2m10.76 kB[22m[1m[22m[2m Γöé gzip: 2.33 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/CWmzcjye.js              [39m[1m[2m 0.12 kB[22m[1m[22m[2m Γöé gzip: 0.12 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/entry/start.Dsp7FpFA.js         [39m[1m[2m 0.12 kB[22m[1m[22m[2m Γöé gzip: 0.11 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/D18ZWs2z.js              [39m[1m[2m 0.23 kB[22m[1m[22m[2m Γöé gzip: 0.16 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/B1u64uBx.js              [39m[1m[2m 0.26 kB[22m[1m[22m[2m Γöé gzip: 0.20 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/CSv3b4fw.js              [39m[1m[2m 0.32 kB[22m[1m[22m[2m Γöé gzip: 0.23 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/BeX5zJ12.js              [39m[1m[2m 0.37 kB[22m[1m[22m[2m Γöé gzip: 0.27 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/DLdlFW72.js              [39m[1m[2m 0.41 kB[22m[1m[22m[2m Γöé gzip: 0.29 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/feBRBmfe.js              [39m[1m[2m 0.54 kB[22m[1m[22m[2m Γöé gzip: 0.34 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/OC-8g2Aq.js              [39m[1m[2m 0.59 kB[22m[1m[22m[2m Γöé gzip: 0.38 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/1.Dl9moyWy.js             [39m[1m[2m 0.62 kB[22m[1m[22m[2m Γöé gzip: 0.37 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/BEn4lJ7r.js              [39m[1m[2m 0.64 kB[22m[1m[22m[2m Γöé gzip: 0.39 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/D9TAt7yM.js              [39m[1m[2m 0.64 kB[22m[1m[22m[2m Γöé gzip: 0.39 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/17.vMwR9UOq.js            [39m[1m[2m 0.77 kB[22m[1m[22m[2m Γöé gzip: 0.47 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/D1i5AdZ6.js              [39m[1m[2m 0.79 kB[22m[1m[22m[2m Γöé gzip: 0.52 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/CQVAexW0.js              [39m[1m[2m 0.89 kB[22m[1m[22m[2m Γöé gzip: 0.51 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/7.CMWoHTy2.js             [39m[1m[2m 0.90 kB[22m[1m[22m[2m Γöé gzip: 0.53 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/eoK0fV9u.js              [39m[1m[2m 0.95 kB[22m[1m[22m[2m Γöé gzip: 0.54 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/N8qvW6NW.js              [39m[1m[2m 0.95 kB[22m[1m[22m[2m Γöé gzip: 0.56 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/DHX8i68Y.js              [39m[1m[2m 1.51 kB[22m[1m[22m[2m Γöé gzip: 0.82 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/DsORPqmI.js              [39m[1m[2m 1.82 kB[22m[1m[22m[2m Γöé gzip: 1.05 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/CxbPyjhF.js              [39m[1m[2m 2.95 kB[22m[1m[22m[2m Γöé gzip: 1.51 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/3.C22iYIFw.js             [39m[1m[2m 3.83 kB[22m[1m[22m[2m Γöé gzip: 1.68 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/DKD-0pZY.js              [39m[1m[2m 3.87 kB[22m[1m[22m[2m Γöé gzip: 1.94 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/2.DJ9GUWrb.js             [39m[1m[2m 5.23 kB[22m[1m[22m[2m Γöé gzip: 2.05 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/13.B-39gqNu.js            [39m[1m[2m 5.63 kB[22m[1m[22m[2m Γöé gzip: 2.24 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/14.BR5My4Av.js            [39m[1m[2m 5.94 kB[22m[1m[22m[2m Γöé gzip: 2.34 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/16.DKckBn5H.js            [39m[1m[2m 6.14 kB[22m[1m[22m[2m Γöé gzip: 2.44 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/5.DbaopEfN.js             [39m[1m[2m 6.16 kB[22m[1m[22m[2m Γöé gzip: 2.61 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/4vI286iy.js              [39m[1m[2m 6.53 kB[22m[1m[22m[2m Γöé gzip: 2.95 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/8.CNdt3fUV.js             [39m[1m[2m 7.59 kB[22m[1m[22m[2m Γöé gzip: 2.24 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/15.CHN5f0cA.js            [39m[1m[2m 8.27 kB[22m[1m[22m[2m Γöé gzip: 3.15 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/BDv34RsJ.js              [39m[1m[2m 8.28 kB[22m[1m[22m[2m Γöé gzip: 2.72 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/12.Mzsu6s1I.js            [39m[1m[2m 8.70 kB[22m[1m[22m[2m Γöé gzip: 3.10 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/entry/app.B_qBxX92.js           [39m[1m[2m 9.47 kB[22m[1m[22m[2m Γöé gzip: 3.81 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/9.CcsGSd5T.js             [39m[1m[2m10.49 kB[22m[1m[22m[2m Γöé gzip: 3.80 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/0.vrQPTS0B.js             [39m[1m[2m11.65 kB[22m[1m[22m[2m Γöé gzip: 3.35 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/6.CZ0SF_7d.js             [39m[1m[2m11.94 kB[22m[1m[22m[2m Γöé gzip: 4.69 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/4.yiHgQymu.js             [39m[1m[2m14.12 kB[22m[1m[22m[2m Γöé gzip: 4.17 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/11.CEw1wc16.js            [39m[1m[2m15.50 kB[22m[1m[22m[2m Γöé gzip: 5.26 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/ClCxhaOO.js              [39m[1m[2m17.05 kB[22m[1m[22m[2m Γöé gzip: 5.81 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/nodes/10.BLl66oVQ.js            [39m[1m[2m19.93 kB[22m[1m[22m[2m Γöé gzip: 5.72 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/hto6SQnH.js              [39m[1m[2m21.33 kB[22m[1m[22m[2m Γöé gzip: 8.39 kB[22m
+[2m.svelte-kit/output/client/[22m[36m_app/immutable/chunks/DHDSlvzy.js              [39m[1m[2m22.26 kB[22m[1m[22m[2m Γöé gzip: 8.83 kB[22m
+[32mΓ£ô built in 3.38s[39m
+[2m.svelte-kit/output/server/[22m[32m.vite/manifest.json                            [39m[1m[2m  8.82 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[35m_app/immutable/assets/_page.dnTvxE2V.css       [39m[1m[2m  0.86 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[35m_app/immutable/assets/_page.C62OQuHh.css       [39m[1m[2m  1.14 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[35m_app/immutable/assets/_page.CWfLod3A.css       [39m[1m[2m  2.35 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[35m_app/immutable/assets/_page.DbpW7Gaz.css       [39m[1m[2m  2.68 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[35m_app/immutable/assets/_page.DZsiTMjA.css       [39m[1m[2m  2.73 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[35m_app/immutable/assets/_page.CeHfVagU.css       [39m[1m[2m  2.74 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[35m_app/immutable/assets/_page.BfZm7Upi.css       [39m[1m[2m  3.06 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[35m_app/immutable/assets/_page.DaqpPwDD.css       [39m[1m[2m  3.60 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[35m_app/immutable/assets/_page.CuzmEWJK.css       [39m[1m[2m  4.03 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[35m_app/immutable/assets/_page.8sLAMXa8.css       [39m[1m[2m  5.05 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[35m_app/immutable/assets/_page.4Dlk9wOV.css       [39m[1m[2m  5.51 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[35m_app/immutable/assets/ChatSystem.Dnb4vbNR.css  [39m[1m[2m 10.76 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/false.js                                [39m[1m[2m  0.05 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36minternal.js                                    [39m[1m[2m  0.33 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/state.svelte.js                         [39m[1m[2m  0.38 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/test/_page.svelte.js             [39m[1m[2m  0.54 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/environment.js                          [39m[1m[2m  0.62 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/community/_id_/_page.svelte.js   [39m[1m[2m  0.68 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/stores.js                               [39m[1m[2m  0.69 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/search/_id_/_page.svelte.js      [39m[1m[2m  0.78 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/temuan/_id_/_page.svelte.js      [39m[1m[2m  0.78 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/fallbacks/error.svelte.js              [39m[1m[2m  1.08 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/utils.js                                [39m[1m[2m  1.15 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/reports/_id_/_page.svelte.js     [39m[1m[2m  1.36 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/index.js                                [39m[1m[2m  1.43 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/status/_page.svelte.js           [39m[1m[2m  1.57 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/chat/_page.svelte.js             [39m[1m[2m  2.56 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/search/_page.svelte.js           [39m[1m[2m  2.80 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/community/chat/_page.svelte.js   [39m[1m[2m  3.10 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/temuan/_page.svelte.js           [39m[1m[2m  3.53 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/_page.svelte.js                  [39m[1m[2m  4.10 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/exports.js                              [39m[1m[2m  5.54 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/demo/_page.svelte.js             [39m[1m[2m  7.27 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/found/_page.svelte.js            [39m[1m[2m  8.33 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/reports/_page.svelte.js          [39m[1m[2m  8.64 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/_layout.svelte.js                [39m[1m[2m 11.48 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/community/_page.svelte.js        [39m[1m[2m 14.43 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/internal.js                             [39m[1m[2m 16.23 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/store.js                                [39m[1m[2m 17.89 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/shared.js                               [39m[1m[2m 18.45 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mremote-entry.js                                [39m[1m[2m 18.87 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mentries/pages/component-test/_page.svelte.js   [39m[1m[2m 20.87 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mchunks/index2.js                               [39m[1m[2m 53.61 kB[22m[1m[22m
+[2m.svelte-kit/output/server/[22m[36mindex.js                                       [39m[1m[2m126.94 kB[22m[1m[22m
+[32mΓ£ô built in 8.18s[39m
+
+Run npm run preview to preview your production build locally.
+
+> Using @sveltejs/adapter-netlify
+[31merror during build:
+Error: Redirects are not 
+supported in netlify.toml. 
+Use _redirects instead. For 
+more details consult the 
+readme's troubleshooting 
+section.
+    at 
+get_publish_directory (file:
+///C:/Users/YYS%20PP%20WAHA%
+20BGL/Desktop/Programming3/p
+roject%201/lost-items-app/no
+de_modules/@sveltejs/adapter
+-netlify/index.js:382:10)
+    at adapt (file:///C:/Use
+rs/YYS%20PP%20WAHA%20BGL/Des
+ktop/Programming3/project%20
+1/lost-items-app/node_module
+s/@sveltejs/adapter-netlify/
+index.js:68:20)
+    at adapt (file:///C:/Use
+rs/YYS%20PP%20WAHA%20BGL/Des
+ktop/Programming3/project%20
+1/lost-items-app/node_module
+s/@sveltejs/kit/src/core/ada
+pt/index.js:41:8)
+    at finalise (file:///C:/
+Users/YYS%20PP%20WAHA%20BGL/
+Desktop/Programming3/project
+%201/lost-items-app/node_mod
+ules/@sveltejs/kit/src/expor
+ts/vite/index.js:1329:13)
+    at async Object.handler 
+(file:///C:/Users/YYS%20PP%2
+0WAHA%20BGL/Desktop/Programm
+ing3/project%201/lost-items-
+app/node_modules/@sveltejs/k
+it/src/exports/vite/index.js
+:1360:5)
+    at async 
+PluginDriver.hookParallel (f
+ile:///C:/Users/YYS%20PP%20W
+AHA%20BGL/Desktop/Programmin
+g3/project%201/lost-items-ap
+p/node_modules/rollup/dist/e
+s/shared/node-entry.js:22304
+:17)
+    at async Object.close (f
+ile:///C:/Users/YYS%20PP%20W
+AHA%20BGL/Desktop/Programmin
+g3/project%201/lost-items-ap
+p/node_modules/rollup/dist/e
+s/shared/node-entry.js:23320
+:13)
+    at async 
+buildEnvironment (file:///C:
+/Users/YYS%20PP%20WAHA%20BGL
+/Desktop/Programming3/projec
+t%201/lost-items-app/node_mo
+dules/vite/dist/node/chunks/
+dep-D4NMHUTW.js:46258:17)
+    at async 
+Object.defaultBuildApp [as 
+buildApp] (file:///C:/Users/
+YYS%20PP%20WAHA%20BGL/Deskto
+p/Programming3/project%201/l
+ost-items-app/node_modules/v
+ite/dist/node/chunks/dep-D4N
+MHUTW.js:46713:5)
+    at async 
+CAC.<anonymous> (file:///C:/
+Users/YYS%20PP%20WAHA%20BGL/
+Desktop/Programming3/project
+%201/lost-items-app/node_mod
+ules/vite/dist/node/cli.js:8
+63:7)[39m

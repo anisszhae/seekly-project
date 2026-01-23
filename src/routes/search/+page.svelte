@@ -205,10 +205,9 @@
 			</div>
 			
 			{#each searchResults as item}
-				<a 
-					href="{item.type === 'lost' ? '/search/' : '/temuan/'}{item.id}" 
+				<div 
 					class="card item-card" 
-					style="display: block; text-decoration: none; color: inherit; cursor: pointer; border-left: 6px solid {item.type === 'lost' ? '#667eea' : '#27ae60'};"
+					style="display: block; position: relative; border-left: 6px solid {item.type === 'lost' ? '#667eea' : '#27ae60'}; margin-bottom: 1.5rem;"
 				>
 					<div class="item-header">
 						<div style="display: flex; align-items: center; gap: 0.5rem;">
@@ -241,7 +240,13 @@
 							<strong>📞 Kontak:</strong> {item.reporterPhone} | {item.reporterEmail}
 						</div>
 					{/if}
-				</a>
+
+					<div style="margin-top: 1rem; border-top: 1px solid #f0f0f0; padding-top: 1rem; display: flex; justify-content: flex-end;">
+						<a href={(item.type === 'lost' ? '/search/' : '/temuan/') + item.id} class="btn btn-primary" style="padding: 8px 16px; font-size: 14px; border-radius: 20px;">
+							👁️ Lihat Detail
+						</a>
+					</div>
+				</div>
 			{/each}
 		{:else}
 			<div class="alert alert-info">

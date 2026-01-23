@@ -100,7 +100,7 @@
 			<p>Memuat data komunitas...</p>
 		</div>
 	{:else if community}
-		<div class="cover-section" style="background-image: url({community.coverImage})">
+		<div class="cover-section" style={`background-image: url(${community.coverImage})`}>
 			<div class="cover-overlay">
 				<a href="/community" on:click|preventDefault={() => history.back()} class="back-link" title="Kembali ke Daftar Komunitas">
 					<svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2.5" fill="none">
@@ -118,7 +118,7 @@
 					<div class="header-actions">
 						{#if isMember}
 							<button class="btn btn-secondary" on:click={toggleJoin}>Keluar</button>
-							<a href="/community/chat?id={community.id}" class="btn btn-primary">Chat</a>
+							<a href={"/community/chat?id=" + community.id} class="btn btn-primary">Chat</a>
 						{:else}
 							<button class="btn btn-primary large" on:click={toggleJoin}>Gabung</button>
 						{/if}

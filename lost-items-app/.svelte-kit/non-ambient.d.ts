@@ -27,7 +27,7 @@ export {};
 
 declare module "$app/types" {
 	export interface AppTypes {
-		RouteId(): "/" | "/chat" | "/community" | "/community/chat" | "/community/[id]" | "/component-test" | "/demo" | "/found" | "/notifications" | "/reports" | "/reports/[id]" | "/search" | "/search/[id]" | "/status" | "/temuan" | "/temuan/[id]" | "/test";
+		RouteId(): "/" | "/chat" | "/community" | "/community/chat" | "/community/[id]" | "/component-test" | "/demo" | "/found" | "/reports" | "/reports/[id]" | "/search" | "/search/[id]" | "/status" | "/temuan" | "/temuan/[id]" | "/test";
 		RouteParams(): {
 			"/community/[id]": { id: string };
 			"/reports/[id]": { id: string };
@@ -43,7 +43,6 @@ declare module "$app/types" {
 			"/component-test": Record<string, never>;
 			"/demo": Record<string, never>;
 			"/found": Record<string, never>;
-			"/notifications": Record<string, never>;
 			"/reports": { id?: string };
 			"/reports/[id]": { id: string };
 			"/search": { id?: string };
@@ -53,7 +52,7 @@ declare module "$app/types" {
 			"/temuan/[id]": { id: string };
 			"/test": Record<string, never>
 		};
-		Pathname(): "/" | "/chat" | "/chat/" | "/community" | "/community/" | "/community/chat" | "/community/chat/" | `/community/${string}` & {} | `/community/${string}/` & {} | "/component-test" | "/component-test/" | "/demo" | "/demo/" | "/found" | "/found/" | "/notifications" | "/notifications/" | "/reports" | "/reports/" | `/reports/${string}` & {} | `/reports/${string}/` & {} | "/search" | "/search/" | `/search/${string}` & {} | `/search/${string}/` & {} | "/status" | "/status/" | "/temuan" | "/temuan/" | `/temuan/${string}` & {} | `/temuan/${string}/` & {} | "/test" | "/test/";
+		Pathname(): "/" | "/chat" | "/chat/" | "/community" | "/community/" | "/community/chat" | "/community/chat/" | `/community/${string}` & {} | `/community/${string}/` & {} | "/component-test" | "/component-test/" | "/demo" | "/demo/" | "/found" | "/found/" | "/reports" | "/reports/" | `/reports/${string}` & {} | `/reports/${string}/` & {} | "/search" | "/search/" | `/search/${string}` & {} | `/search/${string}/` & {} | "/status" | "/status/" | "/temuan" | "/temuan/" | `/temuan/${string}` & {} | `/temuan/${string}/` & {} | "/test" | "/test/";
 		ResolvedPathname(): `${"" | `/${string}`}${ReturnType<AppTypes['Pathname']>}`;
 		Asset(): "/favicon.png" | string & {};
 	}

@@ -1,0 +1,41 @@
+Loading svelte-check in workspace: c:\Users\YYS PP WAHA BGL\Desktop\Programming3\project 1\lost-items-app
+Getting Svelte diagnostics...
+
+c:\Users\YYS PP WAHA BGL\Desktop\Programming3\project 1\lost-items-app\[32msrc\routes\community\forum.svelte[39m:1147:54
+[31mError[39m: Expected token {:else} or {:else if}
+https://svelte.dev/e/expected_token (svelte)
+[36m			<h3 style="margin: 0; color: transparent; background: linear-gradient(45deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+				{#if selectedCategory === 'all'}???? Semua Posting{[35m[36m:/if}
+				{#if selectedCategory === 'lost'}???? Laporan Kehilangan{:/if}[39m
+
+c:\Users\YYS PP WAHA BGL\Desktop\Programming3\project 1\lost-items-app\[32msrc\routes\community\forum.svelte[39m:1147:54
+[31mError[39m: Expected token {:else} or {:else if}
+https://svelte.dev/e/expected_token (js)
+[36m			<h3 style="margin: 0; color: transparent; background: linear-gradient(45deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+				{#if selectedCategory === 'all'}???? Semua Posting{[35m[36m:/if}
+				{#if selectedCategory === 'lost'}???? Laporan Kehilangan{:/if}[39m
+
+c:\Users\YYS PP WAHA BGL\Desktop\Programming3\project 1\lost-items-app\[32mlost-items-app\src\routes\community\forum.svelte[39m:1147:54
+[31mError[39m: Expected token {:else} or {:else if}
+https://svelte.dev/e/expected_token (svelte)
+[36m			<h3 style="margin: 0; color: transparent; background: linear-gradient(45deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+				{#if selectedCategory === 'all'}???? Semua Posting{[35m[36m:/if}
+				{#if selectedCategory === 'lost'}???? Laporan Kehilangan{:/if}[39m
+
+c:\Users\YYS PP WAHA BGL\Desktop\Programming3\project 1\lost-items-app\[32mlost-items-app\src\routes\community\forum.svelte[39m:1147:54
+[31mError[39m: Expected token {:else} or {:else if}
+https://svelte.dev/e/expected_token (js)
+[36m			<h3 style="margin: 0; color: transparent; background: linear-gradient(45deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+				{#if selectedCategory === 'all'}???? Semua Posting{[35m[36m:/if}
+				{#if selectedCategory === 'lost'}???? Laporan Kehilangan{:/if}[39m
+
+c:\Users\YYS PP WAHA BGL\Desktop\Programming3\project 1\lost-items-app\[32mlost-items-app\src\routes\temuan\+page.svelte[39m:209:8
+[31mError[39m: `<a>` cannot be a descendant of `<a>`. The browser will 'repair' the HTML (by moving, removing, or inserting elements) which breaks Svelte's assumptions about the structure of your components.
+https://svelte.dev/e/node_invalid_placement (svelte)
+[36m							<strong>???? Kontak:</strong> 
+							[35m<a href="tel:{report.reporterPhone}" style="color: #27ae60; text-decoration: none;">{report.reporterPhone}</a>[36m
+							|[39m
+
+====================================
+[31msvelte-check found 5 errors and 69 warnings in 18 files
+[39m

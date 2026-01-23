@@ -388,7 +388,7 @@
 					<div class="item-info" style="font-size: 14px; color: #888; margin: 0;">
 						<strong>🕰️ Dilaporkan:</strong> {formatDateReported(item.dateReported)}
 					</div>
-					<a href="{item.type === 'lost' ? '/search/' : '/temuan/'}{item.id}" class="btn" style="padding: 6px 15px; font-size: 12px; border-radius: 20px; background: linear-gradient(45deg, #667eea, #764ba2);">
+					<a href={(item.type === 'lost' ? '/search/' : '/temuan/') + item.id} class="btn" style="padding: 6px 15px; font-size: 12px; border-radius: 20px; background: linear-gradient(45deg, #667eea, #764ba2);">
 						👁️ Detail Laporan
 					</a>
 				</div>

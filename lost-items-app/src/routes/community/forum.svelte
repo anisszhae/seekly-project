@@ -1144,13 +1144,13 @@
 	<div>
 		<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
 			<h3 style="margin: 0; color: transparent; background: linear-gradient(45deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
-				{#if selectedCategory === 'all'}📋 Semua Posting{:/if}
-				{#if selectedCategory === 'lost'}🔍 Laporan Kehilangan{:/if}
-				{#if selectedCategory === 'found'}🧾 Laporan Penemuan{:/if}
-				{#if selectedCategory === 'tips'}💡 Tips & Edukasi{:/if}
-				{#if selectedCategory === 'success'}❤️ Cerita Sukses{:/if}
-				{#if selectedCategory === 'alert'}🚨 Waspada Penipuan{:/if}
-				{#if selectedCategory === 'coordination'}🗺️ Koordinasi Pencarian{:/if}
+				{#if selectedCategory === 'all'}📋 Semua Posting{/if}
+				{#if selectedCategory === 'lost'}🔍 Laporan Kehilangan{/if}
+				{#if selectedCategory === 'found'}🧾 Laporan Penemuan{/if}
+				{#if selectedCategory === 'tips'}💡 Tips & Edukasi{/if}
+				{#if selectedCategory === 'success'}❤️ Cerita Sukses{/if}
+				{#if selectedCategory === 'alert'}🚨 Waspada Penipuan{/if}
+				{#if selectedCategory === 'coordination'}🗺️ Koordinasi Pencarian{/if}
 				({filterPostsByCategory().length} posting)
 			</h3>
 			<button 
@@ -1182,9 +1182,9 @@
 									<span style="background: rgba(26, 188, 156, 0.1); color: #1abc9c; padding: 0.25rem 0.5rem; border-radius: 10px; font-size: 0.8rem;">🪪 {post.qrCode}</span>
 								{/if}
 								<span style="background: rgba(155, 89, 182, 0.1); color: #9b59b6; padding: 0.25rem 0.5rem; border-radius: 10px; font-size: 0.8rem;">
-									{#if post.status === 'lost'}🟥 Hilang{:/if}
-									{#if post.status === 'found'}🟩 Ditemukan{:/if}
-									{#if post.status === 'searching'}🟦 Proses pencarian{:/if}
+									{#if post.status === 'lost'}🟥 Hilang{/if}
+									{#if post.status === 'found'}🟩 Ditemukan{/if}
+									{#if post.status === 'searching'}🟦 Proses pencarian{/if}
 								</span>
 							</div>
 						</div>
@@ -1245,9 +1245,9 @@
 									<span style="background: rgba(26, 188, 156, 0.1); color: #1abc9c; padding: 0.25rem 0.5rem; border-radius: 10px; font-size: 0.8rem;">🪪 {post.qrCode}</span>
 								{/if}
 								<span style="background: rgba(155, 89, 182, 0.1); color: #9b59b6; padding: 0.25rem 0.5rem; border-radius: 10px; font-size: 0.8rem;">
-									{#if post.status === 'lost'}🟥 Hilang{:/if}
-									{#if post.status === 'found'}🟩 Ditemukan{:/if}
-									{#if post.status === 'searching'}🟦 Proses pencarian{:/if}
+									{#if post.status === 'lost'}🟥 Hilang{/if}
+									{#if post.status === 'found'}🟩 Ditemukan{/if}
+									{#if post.status === 'searching'}🟦 Proses pencarian{/if}
 								</span>
 							</div>
 						</div>
@@ -1339,9 +1339,9 @@
 					<span style="background: rgba(26, 188, 156, 0.1); color: #1abc9c; padding: 0.25rem 0.5rem; border-radius: 10px; font-size: 0.9rem;">🪪 {selectedPost.qrCode}</span>
 				{/if}
 				<span style="background: rgba(155, 89, 182, 0.1); color: #9b59b6; padding: 0.25rem 0.5rem; border-radius: 10px; font-size: 0.9rem;">
-					{#if selectedPost.status === 'lost'}🟥 Hilang{:/if}
-					{#if selectedPost.status === 'found'}🟩 Ditemukan{:/if}
-					{#if selectedPost.status === 'searching'}🟦 Proses pencarian{:/if}
+					{#if selectedPost.status === 'lost'}🟥 Hilang{/if}
+					{#if selectedPost.status === 'found'}🟩 Ditemukan{/if}
+					{#if selectedPost.status === 'searching'}🟦 Proses pencarian{/if}
 				</span>
 				{#if selectedPost.isVerified}
 					<span style="background: rgba(46, 204, 113, 0.2); color: #27ae60; padding: 0.25rem 0.5rem; border-radius: 10px; font-size: 0.9rem;">✅ Terverifikasi</span>
@@ -1421,16 +1421,16 @@
 					style="background: rgba(46, 204, 113, 0.1); color: #27ae60; padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem;"
 					on:click={() => toggleFollowPost(selectedPost.id)}
 				>
-					{#if followedPosts.includes(selectedPost.id)}🔔 Following{:/if}
-					{#if !followedPosts.includes(selectedPost.id)}🔔 Follow Post{:/if}
+					{#if followedPosts.includes(selectedPost.id)}🔔 Following{/if}
+					{#if !followedPosts.includes(selectedPost.id)}🔔 Follow Post{/if}
 				</button>
 				<button 
 					class="btn" 
 					style="background: rgba(241, 196, 15, 0.1); color: #f39c12; padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem;"
 					on:click={() => togglePinPost(selectedPost.id)}
 				>
-					{#if selectedPost.isPinned}📌 Unpin{:/if}
-					{#if !selectedPost.isPinned}📌 Pin Post{:/if}
+					{#if selectedPost.isPinned}📌 Unpin{/if}
+					{#if !selectedPost.isPinned}📌 Pin Post{/if}
 				</button>
 				<button 
 					class="btn" 

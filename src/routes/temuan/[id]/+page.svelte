@@ -130,9 +130,9 @@
 					
 					<div class="item-info">
 						<strong>📞 Kontak:</strong> 
-						<a href="tel:{item.reporterPhone}" style="color: #27ae60; text-decoration: none;">{item.reporterPhone}</a>
+						<a href={"tel:" + item.reporterPhone} style="color: #27ae60; text-decoration: none;">{item.reporterPhone}</a>
 						| 
-						<a href="mailto:{item.reporterEmail}" style="color: #27ae60; text-decoration: none;">{item.reporterEmail}</a>
+						<a href={"mailto:" + item.reporterEmail} style="color: #27ae60; text-decoration: none;">{item.reporterEmail}</a>
 					</div>
 				</div>
 			</div>
